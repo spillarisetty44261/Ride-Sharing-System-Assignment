@@ -100,9 +100,3 @@ Driver[D01] Alex Chen | Rating: 4.9 | Completed Rides: 2
 where C++ prints `$16`/`$38.5` — same numbers, just different default
 rounding between the two, nothing to worry about.)
 
-## Notes to self / grader
-
-- Both versions were actually compiled and run, not just written and assumed
-  to work — see the report for terminal screenshots.
-- I didn't bother with setters on `Ride` since ride details shouldn't change
-  after creation anyway; getters only.
